@@ -1,19 +1,19 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-10T01:06:43Z",
+  "generated_at": "2026-12-10T09:09:02Z",
   "overall": {
-    "score": -0.033,
+    "score": -0.07,
     "verdict": "neutral",
-    "score_ex_sentiment": -0.032
+    "score_ex_sentiment": -0.049
   },
   "consensus": {
     "bull": 2,
-    "bear": 1,
-    "neutral": 4,
+    "bear": 3,
+    "neutral": 2,
     "total": 7,
-    "net": 1,
+    "net": -1,
     "need": 3,
-    "ratio": 0.143,
+    "ratio": -0.143,
     "verdict": "neutral"
   },
   "data_as_of": "2026-12-10",
