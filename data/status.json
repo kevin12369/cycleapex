@@ -1,10 +1,10 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-11T01:12:25Z",
+  "generated_at": "2026-12-12T10:53:12Z",
   "overall": {
-    "score": -0.121,
+    "score": -0.032,
     "verdict": "neutral",
-    "score_ex_sentiment": -0.076
+    "score_ex_sentiment": 0.011
   },
   "consensus": {
     "bull": 2,
@@ -17,11 +17,11 @@
     "verdict": "neutral"
   },
   "data_as_of": "2026-12-11",
-  "freshness_status": "live",
-  "freshness_lag_days": 0,
+  "freshness_status": "market_closed",
+  "freshness_lag_days": 1,
   "dims_available": 7,
   "dims_total": 7,
   "dim_rows": 47,
-  "write_skipped": true,
-  "note": "本次结果覆盖度更低已被拒绝，发布的是上一份同截止日数据"
+  "write_skipped": false,
+  "note": "全部维度可用"
 }
