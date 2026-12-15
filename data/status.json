@@ -1,27 +1,27 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-12T10:53:12Z",
+  "generated_at": "2026-12-15T15:12:12Z",
   "overall": {
-    "score": -0.032,
+    "score": -0.067,
     "verdict": "neutral",
-    "score_ex_sentiment": 0.011
+    "score_ex_sentiment": -0.023
   },
   "consensus": {
     "bull": 2,
-    "bear": 3,
-    "neutral": 2,
+    "bear": 4,
+    "neutral": 1,
     "total": 7,
-    "net": -1,
+    "net": -2,
     "need": 3,
-    "ratio": -0.143,
+    "ratio": -0.286,
     "verdict": "neutral"
   },
-  "data_as_of": "2026-12-11",
-  "freshness_status": "market_closed",
-  "freshness_lag_days": 1,
+  "data_as_of": "2026-12-15",
+  "freshness_status": "live",
+  "freshness_lag_days": 0,
   "dims_available": 7,
   "dims_total": 7,
-  "dim_rows": 47,
+  "dim_rows": 48,
   "write_skipped": false,
   "note": "全部维度可用"
 }
