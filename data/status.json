@@ -1,10 +1,10 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-25T01:00:03Z",
+  "generated_at": "2026-12-25T13:02:53Z",
   "overall": {
-    "score": -0.131,
+    "score": -0.139,
     "verdict": "neutral",
-    "score_ex_sentiment": -0.232
+    "score_ex_sentiment": -0.242
   },
   "consensus": {
     "bull": 2,
