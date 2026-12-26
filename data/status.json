@@ -1,10 +1,10 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-25T13:02:53Z",
+  "generated_at": "2026-12-26T00:49:43Z",
   "overall": {
-    "score": -0.139,
+    "score": -0.141,
     "verdict": "neutral",
-    "score_ex_sentiment": -0.242
+    "score_ex_sentiment": -0.243
   },
   "consensus": {
     "bull": 2,
@@ -16,9 +16,9 @@
     "ratio": -0.143,
     "verdict": "neutral"
   },
-  "data_as_of": "2026-12-25",
-  "freshness_status": "live",
-  "freshness_lag_days": 0,
+  "data_as_of": "2026-12-24",
+  "freshness_status": "market_closed",
+  "freshness_lag_days": 2,
   "dims_available": 7,
   "dims_total": 7,
   "dim_rows": 55,
