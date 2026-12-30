@@ -1,27 +1,27 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-29T03:23:31Z",
+  "generated_at": "2026-12-30T01:44:43Z",
   "overall": {
-    "score": -0.107,
+    "score": -0.176,
     "verdict": "neutral",
-    "score_ex_sentiment": -0.184
+    "score_ex_sentiment": -0.263
   },
   "consensus": {
     "bull": 2,
-    "bear": 3,
-    "neutral": 2,
+    "bear": 4,
+    "neutral": 1,
     "total": 7,
-    "net": -1,
+    "net": -2,
     "need": 3,
-    "ratio": -0.143,
+    "ratio": -0.286,
     "verdict": "neutral"
   },
-  "data_as_of": "2026-12-29",
+  "data_as_of": "2026-12-30",
   "freshness_status": "live",
   "freshness_lag_days": 0,
   "dims_available": 7,
   "dims_total": 7,
-  "dim_rows": 56,
+  "dim_rows": 57,
   "write_skipped": false,
   "note": "全部维度可用"
 }
