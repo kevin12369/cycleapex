@@ -1,24 +1,24 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-31T01:27:53Z",
+  "generated_at": "2027-01-01T01:45:51Z",
   "overall": {
-    "score": -0.144,
+    "score": -0.184,
     "verdict": "neutral",
-    "score_ex_sentiment": -0.195
+    "score_ex_sentiment": -0.231
   },
   "consensus": {
     "bull": 1,
-    "bear": 3,
-    "neutral": 3,
+    "bear": 4,
+    "neutral": 2,
     "total": 7,
-    "net": -2,
+    "net": -3,
     "need": 3,
-    "ratio": -0.286,
-    "verdict": "neutral"
+    "ratio": -0.429,
+    "verdict": "bear"
   },
   "data_as_of": "2026-12-31",
   "freshness_status": "live",
-  "freshness_lag_days": 0,
+  "freshness_lag_days": 1,
   "dims_available": 7,
   "dims_total": 7,
   "dim_rows": 58,
