@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "generated_at": "2027-01-01T01:45:51Z",
+  "generated_at": "2027-01-02T01:46:58Z",
   "overall": {
-    "score": -0.184,
+    "score": -0.181,
     "verdict": "neutral",
     "score_ex_sentiment": -0.231
   },
@@ -17,8 +17,8 @@
     "verdict": "bear"
   },
   "data_as_of": "2026-12-31",
-  "freshness_status": "live",
-  "freshness_lag_days": 1,
+  "freshness_status": "market_closed",
+  "freshness_lag_days": 2,
   "dims_available": 7,
   "dims_total": 7,
   "dim_rows": 58,
